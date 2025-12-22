@@ -1,444 +1,290 @@
-# Documentation Update Summary
+# Deep Learning Protocol Wiki
 
-**Date:** December 18, 2025  
-**Status:** ✅ Complete  
-**Build Status:** ✅ Passing (1.73s)
+Welcome to the Deep Learning Protocol Wiki! This is your comprehensive guide to understanding, using, and extending the system.
 
-## Overview
-
-Comprehensive documentation system has been created for the Deep Learning Protocol project, including an updated README, detailed wiki pages, and contribution guidelines.
-
----
-
-## 📄 Files Updated & Created
-
-### 1. README.md (UPDATED)
-- **Location:** `/workspaces/DeepLearningProtocol/README.md`
-- **Changes:**
-  - Added navigation links to wiki and documentation
-  - Reorganized with quick navigation section
-  - Added CI/CD badge
-  - Enhanced Features section with more detail
-  - Updated Architecture section with component descriptions
-  - Added Development section with clear instructions
-  - Improved FAQ with 6 core questions
-  - Added Documentation section with links to all guides
-  - Added Contributing link
-
-**Key Sections Added:**
-- Quick Navigation (top)
-- CI/CD Status Badge
-- Enhanced Architecture Overview
-- Project Structure Diagram
-- Development Guide
-- FAQ Reorganized
-- Documentation Index
-
----
-
-### 2. `/docs` Folder (NEW - 6 Files)
-
-#### 2.1 Getting-Started.md (3.8 KB)
-**Purpose:** 5-minute onboarding guide
-
-**Content:**
-- Prerequisites (.NET 10.0 SDK)
-- Installation steps
-- Build, test, run commands
-- VS Code setup guide
-- First interaction walkthrough
-- Project structure explanation
-- Code understanding basics
-- FAQ for beginners
-- Next steps
-
-**Audience:** New users, developers, beginners
-
----
-
-#### 2.2 Architecture.md (9.2 KB)
-**Purpose:** Complete system design documentation
-
-**Content:**
-- System overview with ASCII diagram
-- 7 component descriptions:
-  - Program Class (UI)
-  - AbstractCore (Processing)
-  - IStateInterface (State)
-  - IAimInterface (Goals)
-  - IDepthInterface (Depth)
-  - DataLossPrevention (DLP)
-  - DeepLearningProtocol (Orchestrator)
-- Data flow scenarios
-- Interface hierarchy diagram
-- Execution flow diagram
-- Design patterns (4 patterns)
-- State management details
-- Extension points
-- Performance considerations
-
-**Audience:** Developers, architects, contributors
-
-**Code References:** All with line numbers
-
----
-
-#### 2.3 Testing.md (7.5 KB)
-**Purpose:** Comprehensive testing guide
-
-**Content:**
-- Test suite overview (7 tests)
-- Running tests (all, specific, coverage)
-- Test details:
-  - GetCurrentState_ReturnsInitialState
-  - UpdateState_ChangesCurrentState
-  - SetAim_UpdatesAimAndState
-  - PursueAim_ReturnsCoreResultWithAim
-  - ProcessAtDepth_AppliesCorrectDepth
-  - ExecuteProtocol_FullFlow
-- Test categories (4 types)
-- Writing new tests (template & examples)
-- XUnit assertions reference
-- Best practices (do's & don'ts)
-- Debugging tests
-- CI/CD integration
-- Coverage tracking
-- Troubleshooting
-- Performance testing
-
-**Audience:** Test writers, QA, developers
-
----
-
-#### 2.4 DLP-Guide.md (10.1 KB)
-**Purpose:** Data Loss Prevention deep dive
-
-**Content:**
-- DLP concept explanation
-- Core detection rules:
-  1. Image file extensions (.png, .jpg, .jpeg)
-  2. Image data URIs (base64, data:image/)
-  3. Keyword detection ("meme")
-  4. Large payload detection (>200 chars, single line)
-- Backup mechanism detailed
-- 5 real-world scenarios
-- Implementation code walkthrough
-- Using DLP in code
-- Configuration options
-- Best practices
-- Testing DLP
-- FAQ (6 questions)
-
-**Audience:** Users, security-focused developers, architects
-
----
-
-#### 2.5 Wiki-Home.md (4.2 KB)
-**Purpose:** GitHub Wiki landing page
-
-**Content:**
-- Quick navigation by role
-- System architecture diagram
-- Commands reference
-- Documentation structure
-- Common questions (6 Q&A)
-- Use cases (4 scenarios)
-- External links
-- Page index
-- Contributing options
-- Project status
-
-**Audience:** Wiki visitors, all roles
-
----
-
-#### 2.6 Wiki-Setup.md (5.8 KB)
-**Purpose:** Guide for setting up GitHub Wiki
-
-**Content:**
-- What is GitHub Wiki explained
-- Step-by-step setup (5 steps):
-  1. Enable Wiki in Settings
-  2. Access the Wiki
-  3. Add pages (2 methods)
-  4. Create navigation
-  5. Create Home page
-- Pages included (4 pages)
-- Linking syntax
-- Managing wiki content
-- Best practices
-- Syncing with repository
-- Troubleshooting (3 common issues)
-- Integration with project docs
-- Example: Adding new feature
-- FAQ (6 questions)
-
-**Audience:** Project maintainers, wiki administrators
-
----
-
-### 3. CONTRIBUTING.md (NEW)
-**Location:** `/workspaces/DeepLearningProtocol/CONTRIBUTING.md`
-**Size:** 9.3 KB
-
-**Content:**
-- Code of Conduct
-- Getting started (Prerequisites, setup, verification)
-- Types of contributions (Bug reports, Features, Code, Docs, Testing)
-- Development workflow (10 detailed steps):
-  1. Fork repository
-  2. Create feature branch
-  3. Make changes
-  4. Add tests
-  5. Verify changes
-  6. Commit with messages
-  7. Push to fork
-  8. Create pull request
-  9. Respond to review
-  10. Merge
-- Code style guide
-  - Naming conventions
-  - Documentation standards
-  - File structure
-- Testing requirements
-- Documentation requirements
-- Security reporting
-- Support resources
-- Roadmap
-- Recognition
-- License
-- Quick reference
-- Common commands
-
-**Audience:** Contributors, maintainers, developers
-
----
-
-## 📊 Documentation Statistics
-
-| File | Size | Type | Purpose |
-|------|------|------|---------|
-| README.md | Updated | Marketing | Project overview & quick start |
-| Getting-Started.md | 3.8 KB | Guide | 5-minute onboarding |
-| Architecture.md | 9.2 KB | Technical | System design deep-dive |
-| Testing.md | 7.5 KB | Technical | Test suite documentation |
-| DLP-Guide.md | 10.1 KB | Technical | Data protection explained |
-| Wiki-Home.md | 4.2 KB | Navigation | Wiki landing page |
-| Wiki-Setup.md | 5.8 KB | Process | Wiki setup instructions |
-| CONTRIBUTING.md | 9.3 KB | Process | Contribution guidelines |
-| **Total** | **49.9 KB** | **8 files** | **Complete documentation** |
-
----
-
-## 🎯 Coverage by Topic
+## 📚 Quick Navigation
 
 ### Getting Started
-- ✅ Installation & prerequisites
-- ✅ Build & run commands
-- ✅ VS Code integration
-- ✅ First interaction guide
-- ✅ Project structure overview
+- **[Getting Started Guide](Getting-Started)** — 5-minute setup and first run
+- **[Installation & Prerequisites](Getting-Started#prerequisites)** — What you need
+- **[Your First Interaction](Getting-Started#first-interaction)** — Run and explore
 
-### Architecture & Design
-- ✅ System overview with diagrams
-- ✅ 7 components documented
-- ✅ Data flow walkthrough
-- ✅ Interface hierarchy
-- ✅ Design patterns explained
-- ✅ Extension points identified
+### Understanding the System
+- **[Architecture Overview](Architecture)** — System design and components
+- **[Component Details](Architecture#components)** — Deep dive into each class
+- **[Data Flow Diagrams](Architecture#data-flow)** — How data moves through the system
+- **[Design Patterns](Architecture#key-design-patterns)** — Architectural patterns used
 
-### Features
-- ✅ DLP (Data Loss Prevention) comprehensive guide
-- ✅ Detection rules with examples
-- ✅ Backup & recovery mechanism
-- ✅ Real-world scenarios
+### Core Features
+- **[Data Loss Prevention (DLP)](DLP-Guide)** — Content protection explained
+- **[DLP Detection Rules](DLP-Guide#detection-rules)** — What gets blocked
+- **[Backup Mechanism](DLP-Guide#backup-mechanism)** — State recovery
+- **[DLP Scenarios](DLP-Guide#scenarios)** — Real-world examples
 
 ### Development
-- ✅ Testing guide (7 tests documented)
-- ✅ Writing new tests
-- ✅ XUnit assertions reference
-- ✅ Code style guide
-- ✅ Contributing workflow (10 steps)
-- ✅ PR process explained
-
-### CI/CD
-- ✅ GitHub Actions workflow linked
-- ✅ Build & test automation
-- ✅ Coverage tracking
-
-### FAQ
-- ✅ 20+ common questions answered
-- ✅ Distributed across docs for context
+- **[Testing Guide](Testing)** — Test suite and writing tests
+- **[Test Categories](Testing#test-categories)** — Different test types
+- **[Running Tests](Testing#running-tests)** — Commands and options
+- **[Contributing Guide](../CONTRIBUTING.md)** — How to contribute
 
 ---
 
-## 🚀 GitHub Wiki Setup (Manual Steps Required)
+## 🚀 Quick Start
 
-The wiki markdown files are ready in `/docs`. To activate on GitHub:
+### Build & Run (30 seconds)
 
-### Quick Setup (5 minutes)
+```bash
+# Clone & setup
+git clone https://github.com/quickattach0-tech/DeepLearningProtocol.git
+cd DeepLearningProtocol
 
-1. **Go to Repository Settings**
-   - Navigate to: `https://github.com/quickattach0-tech/DeepLearningProtocol/settings`
-   - Verify **Wiki** is enabled under Features
+# Build
+dotnet build
 
-2. **Create Wiki Pages**
-   - Click **Wiki** tab in repository
-   - Click **New Page**
-   - Title: "Getting Started"
-   - Content: Copy from `docs/Getting-Started.md`
-   - Save
-   - Repeat for: Architecture, Testing, DLP-Guide
-
-3. **Create Navigation (_Sidebar)**
-   - New Page
-   - Title: `_Sidebar`
-   - Content: See `docs/Wiki-Setup.md` for template
-   - Save
-
-4. **Edit Home Page**
-   - Click **Home** in Wiki
-   - Click **Edit**
-   - Use content from `docs/Wiki-Home.md`
-   - Save
-
-5. **Verify**
-   - Click **Wiki** tab
-   - Should see all pages with sidebar navigation
-
-**Full instructions:** See [docs/Wiki-Setup.md](docs/Wiki-Setup.md)
-
----
-
-## 🏗️ Documentation Hierarchy
-
-```
-README.md (Project Overview)
-    ↓
-    ├─ Quick Start & FAQ
-    ├─ Architecture Overview
-    └─ Links to Full Docs
-        ↓
-        ├─ /docs/Getting-Started.md
-        │  └─ Onboarding guide
-        │
-        ├─ /docs/Architecture.md
-        │  └─ System design
-        │
-        ├─ /docs/Testing.md
-        │  └─ Test suite
-        │
-        ├─ /docs/DLP-Guide.md
-        │  └─ Data protection
-        │
-        ├─ /docs/Wiki-Setup.md
-        │  └─ Wiki management
-        │
-        ├─ CONTRIBUTING.md
-        │  └─ Dev guidelines
-        │
-        └─ GitHub Wiki (GitHub.com)
-           └─ Web-based versions
+# Run
+dotnet run --project DeepLearningProtocol/DeepLearningProtocol.csproj
 ```
 
----
+### First Test (10 seconds)
 
-## ✅ Quality Checklist
+```bash
+dotnet test
+```
 
-- ✅ All documentation files created
-- ✅ Build verified (passing)
-- ✅ README.md enhanced with navigation
-- ✅ 6 comprehensive guide documents
-- ✅ Contributing guidelines complete
-- ✅ Wiki setup instructions provided
-- ✅ Code references with line numbers
-- ✅ Links between documents
-- ✅ Examples and scenarios included
-- ✅ FAQ sections comprehensive
-- ✅ Diagrams and visual aids included
-- ✅ Best practices documented
-- ✅ Troubleshooting guides included
-- ✅ Version control ready (git-compatible)
+Expected: All 7 tests pass ✅
 
 ---
 
-## 📚 Usage Guide
+## 📖 Documentation Map
 
-### For Users
-1. Read: [README.md](../README.md) → Quick overview
-2. Read: [Getting Started](Getting-Started.md) → Hands-on setup
-3. Use: Interactive protocol → Learn by doing
+### By Role
 
-### For Developers
-1. Read: [Architecture](Architecture.md) → Understand system
-2. Read: [Testing](Testing.md) → Learn test suite
-3. Read: [DLP Guide](DLP-Guide.md) → Understand protection
+**Users (Just want to run the app)**
+1. [Getting Started](Getting-Started) — Setup in 5 minutes
+2. [FAQ](../README.md#faq) — Common questions
+3. [Features](../README.md#features) — What it can do
 
-### For Contributors
-1. Read: [Contributing](../CONTRIBUTING.md) → Contribution process
-2. Read: [Code Style](../CONTRIBUTING.md#code-style-guide) → Formatting rules
-3. Read: [Testing Requirements](../CONTRIBUTING.md#testing-requirements) → What to test
-4. Contribute: Follow 10-step workflow
+**Developers (Want to understand internals)**
+1. [Architecture](Architecture) — System design
+2. [Code Structure](Architecture#components) — Class organization
+3. [Testing Guide](Testing) — How tests work
+4. [DLP Guide](DLP-Guide) — Protection mechanisms
 
-### For Wiki Managers
-1. Read: [Wiki Setup](Wiki-Setup.md) → Setup instructions
-2. Execute: 5-minute setup process
-3. Maintain: Keep wiki in sync with `/docs` folder
+**Contributors (Want to add features)**
+1. [Contributing Guide](../CONTRIBUTING.md) — Development process
+2. [Code Style Guide](../CONTRIBUTING.md#code-style-guide) — Formatting rules
+3. [Testing Requirements](../CONTRIBUTING.md#testing-requirements) — What to test
+4. [Workflow](../CONTRIBUTING.md#development-workflow) — PR process
 
 ---
 
-## 🔗 Quick Links
+## 🏗️ System Architecture (Visual)
 
-**Repository:** https://github.com/quickattach0-tech/DeepLearningProtocol  
-**Issues:** https://github.com/quickattach0-tech/DeepLearningProtocol/issues  
-**Discussions:** https://github.com/quickattach0-tech/DeepLearningProtocol/discussions  
-**Pull Requests:** https://github.com/quickattach0-tech/DeepLearningProtocol/pulls
-
----
-
-## 📋 Next Actions
-
-### Immediate (Now)
-- ✅ Documentation created locally
-- ✅ Build verified
-
-### Short-term (Before First Push)
-- [ ] Review all documentation files
-- [ ] Make any local corrections
-- [ ] Commit to git: `git add docs/ CONTRIBUTING.md && git commit -m "Add comprehensive documentation"`
-- [ ] Push to GitHub: `git push origin main`
-
-### Medium-term (After Push to GitHub)
-- [ ] Enable Wiki in repository settings
-- [ ] Add wiki pages (5-minute setup)
-- [ ] Create _Sidebar for navigation
-- [ ] Verify wiki appears on GitHub
-
-### Long-term (Ongoing)
-- [ ] Keep wiki updated as project evolves
-- [ ] Add new guides as features are added
-- [ ] Monitor Issues/Discussions for documentation gaps
-- [ ] Update FAQ based on user questions
-
----
-
-## 📞 Support
-
-**Questions about documentation?**
-- Open an [Issue](https://github.com/quickattach0-tech/DeepLearningProtocol/issues)
-- Start a [Discussion](https://github.com/quickattach0-tech/DeepLearningProtocol/discussions)
-- Check existing docs for answers
-
-**Want to improve docs?**
-- Follow [Contributing Guide](../CONTRIBUTING.md)
-- Create PR with improvements
-- Update relevant files in `/docs` folder
+```
+┌─────────────────────────────────────────┐
+│        Deep Learning Protocol           │
+│   Multi-Layered Reasoning System        │
+└──────────────────┬──────────────────────┘
+                   │
+        ┌──────────┴──────────┐
+        │                     │
+    ┌───▼────┐            ┌──▼──────┐
+    │  User  │ ◄────────► │  FAQ    │
+    │ Menu   │            │ Browser │
+    │ System │            │         │
+    └───┬────┘            └─────────┘
+        │
+    ┌───▼──────────────────────────────┐
+    │   DeepLearningProtocol           │
+    │   (Orchestrator)                 │
+    │                                  │
+    │  • SetAim()                      │
+    │  • ProcessAtDepth()              │
+    │  • PursueAim()                   │
+    │  • ExecuteProtocol()             │
+    └───┬──────────────────────────────┘
+        │
+    ┌───▼──────────────────────────────┐
+    │  AbstractCore                    │
+    │  (Processing Layer)              │
+    │                                  │
+    │  ProcessCoreReasoning()          │
+    │  - Wraps in [Abstract Core]      │
+    │  - Recursive depth application   │
+    └───┬──────────────────────────────┘
+        │
+    ┌───▼──────────────────────────────┐
+    │  DataLossPrevention (DLP)        │
+    │  (Protection Layer)              │
+    │                                  │
+    │  • IsSuspiciousContent()         │
+    │  • BackupState()                 │
+    │  • Block risky updates           │
+    └──────────────────────────────────┘
+```
 
 ---
 
-**Documentation System Status:** ✅ **COMPLETE**
+## 🔧 Commands Reference
 
-Generated: December 18, 2025  
-Total Files: 8  
-Total Size: 49.9 KB  
-Build Status: PASSING ✅
+### Build & Test
+
+```bash
+# Build
+dotnet build
+
+# Run
+dotnet run --project DeepLearningProtocol/DeepLearningProtocol.csproj
+
+# Test (all)
+dotnet test
+
+# Test (specific)
+dotnet test --filter "TestName"
+
+# Test (with coverage)
+dotnet test /p:CollectCoverage=true
+```
+
+### VS Code
+
+```bash
+# Launch in VS Code
+code .
+
+# In VS Code:
+# Ctrl+Shift+B  — Run (default task)
+# F5            — Debug with breakpoints
+# Ctrl+Shift+T  — Run tests
+```
+
+---
+
+## 📚 Documentation Structure
+
+```
+DeepLearningProtocol/
+├── README.md                      # Project overview
+├── CONTRIBUTING.md                # Contribution guide
+├── docs/
+│   ├── Getting-Started.md         # Installation & first run
+│   ├── Architecture.md            # System design deep dive
+│   ├── Testing.md                 # Test suite guide
+│   └── DLP-Guide.md               # Data Loss Prevention details
+├── .github/
+│   └── workflows/
+│       └── dotnet.yml             # CI/CD pipeline
+└── DeepLearningProtocol/
+    └── Program.cs                 # All implementation (573 lines)
+```
+
+---
+
+## ❓ Common Questions
+
+**Q: How do I get started?**  
+A: Read the [Getting Started Guide](Getting-Started) — covers everything in 5 minutes.
+
+**Q: How does the protocol work?**  
+A: Check [Architecture Overview](Architecture) for a complete walkthrough.
+
+**Q: What is DLP and how does it work?**  
+A: See [DLP Guide](DLP-Guide) for comprehensive protection mechanism explanation.
+
+**Q: How do I run tests?**  
+A: See [Testing Guide](Testing) or run `dotnet test`.
+
+**Q: How can I contribute?**  
+A: Read [Contributing Guide](../CONTRIBUTING.md) for the full process.
+
+**Q: Where's the main code?**  
+A: Everything is in [Program.cs](../DeepLearningProtocol/Program.cs) (~573 lines, fully documented).
+
+---
+
+## 🎯 Use Cases
+
+### Use Case 1: Learn About Deep Learning
+- Read [Architecture Guide](Architecture)
+- Run the interactive protocol
+- Explore code in [Program.cs](../DeepLearningProtocol/Program.cs)
+
+### Use Case 2: Understand Data Protection
+- Read [DLP Guide](DLP-Guide)
+- Review detection rules
+- Test with different inputs
+
+### Use Case 3: Write a Test
+- Read [Testing Guide](Testing)
+- Look at existing tests
+- Follow [Code Style Guide](../CONTRIBUTING.md#code-style-guide)
+
+### Use Case 4: Add a Feature
+- Read [Contributing Guide](../CONTRIBUTING.md)
+- Check [Architecture](Architecture) for extension points
+- Follow development workflow
+
+---
+
+## 🔗 External Links
+
+- **[GitHub Repository](https://github.com/quickattach0-tech/DeepLearningProtocol)**
+- **[Issues & Bug Reports](https://github.com/quickattach0-tech/DeepLearningProtocol/issues)**
+- **[Pull Requests](https://github.com/quickattach0-tech/DeepLearningProtocol/pulls)**
+- **[Discussions](https://github.com/quickattach0-tech/DeepLearningProtocol/discussions)**
+
+---
+
+## 📋 Page Index
+
+### Overview
+- **[Home](Home)** — This page
+- **[README](../README.md)** — Project overview
+- **[FAQ](../README.md#faq)** — Common questions
+
+### User Guides
+- **[Getting Started](Getting-Started)** — Installation & first run
+- **[Architecture](Architecture)** — How it all works
+- **[DLP Guide](DLP-Guide)** — Data protection
+
+### Developer Guides
+- **[Testing Guide](Testing)** — Test suite
+- **[Contributing Guide](../CONTRIBUTING.md)** — How to contribute
+
+### Reference
+- **[CLI Commands](#commands-reference)** — Common commands
+- **[Architecture Diagram](#system-architecture-visual)** — Visual overview
+
+---
+
+## 🤝 Contributing
+
+Have a question? Found a bug? Want to contribute?
+
+- 🐛 **[Report Bug](https://github.com/quickattach0-tech/DeepLearningProtocol/issues)** — File an issue
+- ✨ **[Request Feature](https://github.com/quickattach0-tech/DeepLearningProtocol/issues)** — Suggest enhancement
+- 💬 **[Start Discussion](https://github.com/quickattach0-tech/DeepLearningProtocol/discussions)** — Ask question
+- 🔧 **[Submit PR](https://github.com/quickattach0-tech/DeepLearningProtocol/pulls)** — Contribute code
+- 📝 **[Improve Docs](../CONTRIBUTING.md)** — Update documentation
+
+See [Contributing Guide](../CONTRIBUTING.md) for complete details.
+
+---
+
+## 📊 Project Status
+
+- ✅ **Build:** Passing (2.1s)
+- ✅ **Tests:** 7/7 passing
+- ✅ **Documentation:** Complete
+- ✅ **CI/CD:** GitHub Actions configured
+- 🚀 **Status:** Production-ready
+
+---
+
+**Last Updated:** December 18, 2025  
+**Maintained by:** [@quickattach0-tech](https://github.com/quickattach0-tech)
+
+---
+
+**Start exploring:** [Getting Started Guide](Getting-Started) →
+
